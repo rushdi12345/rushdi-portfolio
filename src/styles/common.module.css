@@ -1,0 +1,103 @@
+.section {
+    padding: 6rem 0;
+}
+
+.sectionLg {
+    padding: 8rem 0;
+}
+
+.sectionSm {
+    padding: 4rem 0;
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 4rem 0;
+    }
+
+    .sectionLg {
+        padding: 5rem 0;
+    }
+
+    .sectionSm {
+        padding: 3rem 0;
+    }
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
+.grid {
+    display: grid;
+    gap: 2.5rem;
+}
+
+@media (min-width: 768px) {
+    .grid2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .grid3 {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem;
+    }
+}
+
+.textCenter {
+    text-align: center;
+}
+
+.textGradient {
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.mb8 {
+    margin-bottom: 2rem;
+}
+
+.mb12 {
+    margin-bottom: 3rem;
+}
+
+.mt12 {
+    margin-top: 3rem;
+}
+
+.spaceY6>*+* {
+    margin-top: 1.5rem;
+}
+
+.spaceY8>*+* {
+    margin-top: 2rem;
+}
+
+.flexCenter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gap4 {
+    gap: 1rem;
+}
+
+.gap6 {
+    gap: 1.5rem;
+}

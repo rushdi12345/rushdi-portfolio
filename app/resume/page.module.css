@@ -1,0 +1,185 @@
+/* Resume Page Styles */
+.main {
+    min-height: 100vh;
+}
+
+.section {
+    padding: 8rem 0;
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 5rem 0;
+    }
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--accent-primary);
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+    .title {
+        font-size: 3rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .title {
+        font-size: 3.75rem;
+    }
+}
+
+.textGradient {
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    max-width: 48rem;
+    margin: 0 auto 2rem;
+    line-height: 1.75;
+}
+
+.pdfContainer {
+    max-width: 80rem;
+    margin: 0 auto;
+    position: relative;
+}
+
+.pdfWrapper {
+    position: relative;
+    background: var(--card-bg);
+    border-radius: 1rem;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.pdfFrame {
+    width: 100%;
+    height: 50rem;
+}
+
+@media (min-width: 768px) {
+    .pdfFrame {
+        height: 62.5rem;
+    }
+}
+
+.fallback {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    text-align: center;
+    gap: 1.5rem;
+}
+
+.fallbackIcon {
+    width: 5rem;
+    height: 5rem;
+    color: var(--accent-primary);
+}
+
+.fallbackText {
+    color: var(--text-secondary);
+    font-size: 1.125rem;
+}
+
+.floatingButton {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+}
+
+.altDownload {
+    margin-top: 3rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.altText {
+    color: var(--text-secondary);
+    font-size: 1.125rem;
+}
+
+/* CTA Section */
+.ctaSection {
+    padding: 6rem 0;
+    background: rgba(15, 23, 41, 0.3);
+}
+
+@media (max-width: 768px) {
+    .ctaSection {
+        padding: 4rem 0;
+    }
+}
+
+.ctaCard {
+    max-width: 48rem;
+    margin: 0 auto;
+    background: linear-gradient(to bottom right, rgba(6, 182, 212, 0.1), rgba(16, 185, 129, 0.1));
+    border: 1px solid rgba(6, 182, 212, 0.2);
+    border-radius: 1rem;
+    padding: 3rem;
+    text-align: center;
+}
+
+.ctaTitle {
+    font-size: 1.875rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.ctaText {
+    color: var(--text-secondary);
+    font-size: 1.125rem;
+    line-height: 1.75;
+    margin-bottom: 2rem;
+}
+
+.ctaButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.ctaLink {
+    text-decoration: none;
+}

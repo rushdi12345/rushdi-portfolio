@@ -1,0 +1,20 @@
+.card {
+    background: var(--card-bg);
+    border-radius: 0.75rem;
+    padding: 2rem;
+    border: 1px solid var(--border);
+}
+
+.hover {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.hover:hover {
+    transform: scale(1.02);
+    border-color: var(--accent-primary);
+}
+
+.glow {
+    box-shadow: 0 0 20px var(--border-glow);
+}
